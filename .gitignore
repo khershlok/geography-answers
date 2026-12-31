@@ -1,0 +1,2 @@
+# Readable source stays on this computer; the site publishes it encrypted in index.html (see src/build.sh).
+src/
